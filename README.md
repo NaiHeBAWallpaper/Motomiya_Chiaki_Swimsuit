@@ -1,3 +1,5 @@
+![Motomiya Chiaki (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Motomiya Chiaki (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
